@@ -105,8 +105,8 @@ public class FrcButtonPanel extends TrcGameController
             buttonTypeMap.put(BLUE2, ButtonType.Blue2);
             buttonTypeMap.put(YELLOW2, ButtonType.Yellow2);
             buttonTypeMap.put(WHITE2, ButtonType.White2);
-            super.init();
         }
+        super.init();
     }   //FrcButtonPanel
 
     /**

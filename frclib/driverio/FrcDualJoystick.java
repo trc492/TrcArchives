@@ -154,8 +154,8 @@ public class FrcDualJoystick extends TrcGameController
             buttonTypeMap.put(RIGHT_BUTTON_10, ButtonType.RightButton10);
             buttonTypeMap.put(RIGHT_BUTTON_11, ButtonType.RightButton11);
             buttonTypeMap.put(RIGHT_BUTTON_12, ButtonType.RightButton12);
-            super.init();
         }
+        super.init();
     }   //FrcDualJoystick
 
     /**
